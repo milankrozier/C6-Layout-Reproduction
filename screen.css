@@ -1,4 +1,61 @@
-/* Add screen styles below */
-a.active {
-    font-weight: bold;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar {
+    background: #ED702D;
+    width: auto;
+    height: 40px;
+    display: flex;
+}
+.logo {
+    color: #FFFFFF;
+    border-style: solid;
+    border-width: 2px;
+    margin-left: 5px;
+}
+h1 {
+    font-size: large;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+h2 {
+    font-size: medium;
+    font-weight: 500;
+    display: inline;
+}
+.login {
+    margin-left: 1300px;
+    padding-top: 12px;
+}
+.content {
+    background: #F6F6F0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 18px;
+    align-items: flex-start;
+    justify-content: center;
+}
+.numbers {
+    color: gray;
+}
+li {
+    list-style: triangle;
+    color: gray;
+    display: inline;
+}
+b {
+    color: black;
+    padding-left: 5px;
+}
+.source {
+    font-size: 12px;
+    display: inline;
+}
+p {
+    font-size: 10px;
+    color: gray;
+    padding-left: 15px;
 }
